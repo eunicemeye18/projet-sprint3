@@ -20,4 +20,27 @@ void main() {
       print("Produit : $nom - Prix : $prix FCFA");
     }
   }
+  
+  // Une liste pour stocker les IDs commandés, une autre pour stocker les Quantités.
+  List<String> panierIds = [];
+  List<int> panierQuantites = [];
+
+  // Un Set reste un ensemble simple de textes uniques (sans doublons)
+  Set<String> codesPromo = {};
+
+  // Ajouter des articles : on ajoute l'ID et la quantité aux mêmes positions
+  panierIds.add("ART-01");
+  panierQuantites.add(2); // Signifie : 2 fois l'article ART-01
+
+  panierIds.add("ART-02");
+  panierQuantites.add(1); // Signifie : 1 fois l'article ART-02
+
+  // Ajout du code promo (le Set élimine les copies)
+  codesPromo.add("FORGE10");
+  codesPromo.add("FORGE10");
+
+  print("Articles dans le panier : $panierIds");
+  print("Quantités correspondantes : $panierQuantites");
+  print("Code promo enregistré : $codesPromo");
 }
+
