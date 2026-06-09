@@ -42,5 +42,6 @@ void main() {
   print("Articles dans le panier : $panierIds");
   print("Quantités correspondantes : $panierQuantites");
   print("Code promo enregistré : $codesPromo");
+  
 }
 
